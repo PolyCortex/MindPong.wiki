@@ -12,6 +12,10 @@ bugfix/your-branch-name : any work on a bug of the project
 
 The commit message must describe explicitly what are your changes. Those changes must address only one specific task.
 
+#### Pull Request
+
+When you're done with your branch, you'll probably want to merge it into master. Please do a Pull Request.
+
 #### Example
 
 Let's say we want to add an exit button to the interface. We would want to create a new branch from master named like this:
