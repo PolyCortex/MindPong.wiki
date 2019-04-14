@@ -2,7 +2,7 @@ Welcome to the MindPong wiki!
 
 ## Introduction
 
-Our student club’s flagship demonstration brain-computer interface, MindPong, offers the means for players’ brain waves to communicate with a computer and directly see the impact of quick changes in brain activity.  Like a pioneering mind-controlled game of the same name before it (https://vimeo.com/105356035), our version of MindPong offers the means for players’ brain waves to communicate with a computer and directly see the impact of quick changes in brain activity.  Unlike the other MindPong which drew inspiration from the well-known arcade video game ‘Pong’ however, our MindPong was created after the actual game of ‘Ping Pong’.  The goal of the two-player game is to physically move a real ping pong ball in your opponent’s direction using none other than your own brain-waves.
+Our student club’s flagship demonstration brain-computer interface, MindPong, offers the means for players’ brain waves to communicate with a computer and directly see the impact of quick changes in brain activity.  Unlike a pioneering mind-controlled game of the same name before it which drew inspiration from the well-known arcade video game ‘Pong’ (https://vimeo.com/105356035) , our MindPong was created after the actual game of ‘Ping Pong’.  The goal of the two-player game is to physically move a real ping pong ball in your opponent’s direction using none other than your own brain-waves.
 
 ## MindPong Overview
 
