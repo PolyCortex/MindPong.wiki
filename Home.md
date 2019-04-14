@@ -35,12 +35,16 @@ The circuit makes it possible to use a PWM to control the fans' speed. To do so,
 
 *Figure 3 Fans PCB DipTrace circuit schematic and layout*
 
+![fansCircuit (Custom)](https://user-images.githubusercontent.com/35876258/56097371-17a68980-5ec1-11e9-9b56-cae92a4dae93.jpg)
+
+*Figure 4 Assembled fans PCB circuit*
+
 #### Lasers and laser receivers 
 Also added to MindPong in the past year is a ball laser detection system.  When the ball crosses the laser detection area at the extremity of the tube on the opposite side of the player, the flag is raised to indicate the player’s victory.   The flags circuit is composed of three components for each of the two flags: a laser emitter, a laser receiver and a servomotor with the flag affixed to it. They are all linked to the arduino's GPIOs (digital pins) and powered by the 5V output of the arduino. 
 
 ![Figure 3](https://user-images.githubusercontent.com/35876258/56096330-c2fd1180-5eb4-11e9-951f-9f59f553fdef.png)
 
-*Figure 4 Lasers and flags example setup diagram*
+*Figure 5 Lasers and flags example setup diagram*
 
 ## Experimental Features
 
@@ -50,24 +54,24 @@ As part of our MindPong optimization efforts, our team set out to add to an elec
 
 <img width="829" alt="AuxTest2" src="https://user-images.githubusercontent.com/35876258/56096709-bc24cd80-5eb9-11e9-9377-b0f111ef5691.png">
 
-*Figure 5 PolyCortex members testing the auxiliary electrode*
+*Figure 6 PolyCortex members testing the auxiliary electrode*
 
 <img width="836" alt="auxTest" src="https://user-images.githubusercontent.com/35876258/56096696-85e74e00-5eb9-11e9-8d0d-619ed2a3a44c.png">
 
-*Figure 6 PolyCortex members viewing the auxiliary electrode signal with the muse-lsl viewer*
+*Figure 7 PolyCortex members viewing the auxiliary electrode signal with the muse-lsl viewer*
 
 #### Beta mode 
 For example, wide reductions in alpha and beta frequency range activities, corresponding to 8 Hz and above, have been associated with math problem solving [2].  For our purposes, the added electrode should allow us to determine, over repeated trials, if a significant amplitude suppression of activity that surpasses 8 Hz can be observed in posterior locations when mental arithmetic is performed.
 
 ![Figure 4](https://user-images.githubusercontent.com/35876258/56096339-ecb63880-5eb4-11e9-8dc3-058f69afa337.png)
 
-*Figure 7 Occipital lobe and muse auxiliary electrode available placements within the 10-20 system*
+*Figure 8 Occipital lobe and muse auxiliary electrode available placements within the 10-20 system*
 
 A clearer indication that mental change has occurred in response to thinking is important to us, as it allows players to more directly and volitionally influence their brain activity and therefore have control over the movement of the ball.  To test the new electrode, we proceeded to perform the eye closure test with the auxiliary electrode positioned at a posterior location (Fpz-O2).  As can be seen in 2D and 3D spectrograms, activity was raised in approximately the 10-12 Hz frequency range with sustained eye closure compared with the eyes open condition.  
 
 ![Figure 5](https://user-images.githubusercontent.com/35876258/56096363-2be48980-5eb5-11e9-92fa-0e621b18e01c.png)
 
-*Figure 8 Eyes open and closed 2D and 3D spectrograms*
+*Figure 9 Eyes open and closed 2D and 3D spectrograms*
 
 While reproducing the electrode addition project was successful, the MindPong software does not currently receive data from the auxiliary electrode and we intend to integrate the feature in future iterations of the game.  Higher than 8 Hz can still be selected as the game-driving signal using the headset’s standard electrodes. 
 
